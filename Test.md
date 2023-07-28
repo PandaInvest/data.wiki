@@ -1,6 +1,6 @@
 asd
 
 
-```sql
-sql select * from dbo.table
+```
+select * from dbo.table
 ```
