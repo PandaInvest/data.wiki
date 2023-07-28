@@ -1,4 +1,6 @@
 asd
 
 
-```sql select * from dbo.table```
+```sql
+sql select * from dbo.table
+```
