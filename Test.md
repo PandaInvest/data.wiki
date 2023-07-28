@@ -1,4 +1,4 @@
 asd
 
 
-`select * from dbo.table`
+`sql select * from dbo.table`
